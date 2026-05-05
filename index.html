@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adopt Me Servers</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow: hidden;
+
+    /* Center everything */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    /* Cropped / zoomed background effect */
+    background: linear-gradient(270deg, #ffb6f9, #ff69b4, #ffc0cb, #ff8ad8);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+}
+
+/* background animation */
+@keyframes bgMove {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+}
+
+.container {
+    text-align: center;
+    transform: scale(1.05); /* slight crop zoom effect */
+}
+
+h1 {
+    font-size: 50px;
+    text-shadow: 0 0 20px #ff69b4;
+}
+
+/* Server box */
+.server {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px pink;
+}
+
+/* Neon pink JOIN button */
+.join-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+
+    background: #ff4fd8;
+    box-shadow: 0 0 10px #ff4fd8, 0 0 25px #ff4fd8;
+
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background: #ff85e6;
+    box-shadow: 0 0 25px #ff85e6, 0 0 50px #ff85e6;
+    transform: scale(1.15);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🌸 Adopt Me Servers 🌸</h1>
+
+    <div class="server">
+        <h2>🇰🇷 Korean Server</h2>
+        <a class="join-btn" href="https://roblox.com.ge/games/920587237/Adopt-Me?privateServerLinkCode=02741212892328928454674774219776">
+            JOIN
+        </a>
+    </div>
+
+    <div class="server">
+        <h2>🇯🇵 Japanese Server</h2>
+        <a class="join-btn" href="https://roblox.com.ge/games/920587237/Adopt-Me?privateServerLinkCode=02741212892328928454674774219776">
+            JOIN
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
